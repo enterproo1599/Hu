@@ -1,0 +1,6 @@
+{
+  "name": "AI Company",
+  "description": "Autonomous multi-department AI organization running on your own API keys (BYOK) with real agent tool parity, execution backends, and verified deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
